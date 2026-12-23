@@ -16,26 +16,30 @@
 
 ---
 
-# Overview
-- Keeping a focus on apps, Caslor Konsta builds products under several conceptual company names (**not real businesses**)
-- Our goal is to build apps anyone can use, regardless of cost
-- None of our apps require an internet connection, giving you a simple, private experience with zero tracking.
-- Several of our apps are quite useful, like Hardware View6 and View7, which allow you to track hardware statistics.
-- Together, we plan to build more apps that work without the internet to help people with their daily tasks.
-- All of us are committed to growing as a team so that you can advance your career, learn new skills, and succeed right alongside us.
+# Info!
+Caslor Konsta is a 15-member development collective dedicated to collaborative building and making anything possible for anyone.
+While we previously focused on small utilities in Python and AutoHotkey, we have since expanded into C# and C++.
+Moving forward, we aim to grow our ecosystem by supporting more programming languages and cross-platform operating systems.
+We offer several conceptual companies (not real businesses) and dedicated brands:
+## Kernel Force (KF)
+- MKG
+- CYZON
+- Xvrca
+- Monstraut
+
+## ACRYION
+... [expand](https://github.com/hmehfg/Caslor-Konsta/blob/main/C-Companies%26Brands.md)
 
 # Releases
-- [Hardware View7 (latest)](https://github.com/hmehfg/Caslor-Konsta/releases/tag/HWV7)
-- [Magisteriel GeoBuilder](https://github.com/hmehfg/Caslor/releases#release-Magisteriel_GeoBuilder)
+- [Hardware View7.1 (latest)](https://github.com/hmehfg/Caslor-Konsta/releases/tag/HWV7.1)
+- [Hardware View7](https://github.com/hmehfg/Caslor-Konsta/releases/tag/HWV7)
 
 [See more](https://github.com/hmehfg/Caslor/releases)
 
-# Installing apps
-Installing many of our apps is fairly easy
-You can also download apps in our Discord: https://discord.gg/nHCf9pMrQ7
-
-1. Go to releases and choose the app you want to install
-2. Scroll down until you are at the 'Assets' section of that release
-3. Download the .zip or installer
-
-You've now installed a Caslor Konsta app
+# Installing Caslor Konsta's software
+Installing our software is straightforward:
+You can either install an app in:
+- our [Releases](https://github.com/hmehfg/Caslor-Konsta/releases)
+OR
+- our [Discord](https://discord.gg/nHCf9pMrQ7) (often redirects to GitHub releases)
+After installing, open the application to run it. Several apps have installers, so follow their steps.
